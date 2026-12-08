@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Privacy Policy for Arrowly — Arrow Escape, an offline casual arrow puzzle game." />
+  <title>Privacy Policy · Arrowly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F7F3EC;
+      --elevated: #FFFBF6;
+      --muted: #EDE6DC;
+      --grid: #E4DCD0;
+      --text: #1C1A17;
+      --text-secondary: #6B645C;
+      --on-accent: #F7F3EC;
+      --accent: #2F5D50;
+      --accent-soft: #D8E5DF;
+      --danger: #B42318;
+      --shadow: rgba(28, 26, 23, 0.1);
+      --font-display: "Manrope", "Inter", system-ui, sans-serif;
+      --font-body: "Inter", system-ui, sans-serif;
+      --radius: 18px;
+      --max: 720px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #141311;
+      --elevated: #1E1C19;
+      --muted: #2A2723;
+      --grid: #3A3530;
+      --text: #F3EEE6;
+      --text-secondary: #A79F94;
+      --on-accent: #141311;
+      --accent: #7CB9A4;
+      --accent-soft: #243832;
+      --danger: #FF8A7A;
+      --shadow: rgba(0, 0, 0, 0.4);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background:
+        radial-gradient(ellipse 80% 50% at 10% -10%, var(--accent-soft), transparent 55%),
+        radial-gradient(ellipse 60% 40% at 100% 0%, var(--muted), transparent 50%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 36px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--grid);
+    }
+
+    .brand {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 6vw, 2.6rem);
+      font-weight: 700;
+      letter-spacing: -0.06em;
+      line-height: 1.05;
+      color: var(--text);
+    }
+
+    .tagline {
+      margin-top: 8px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      max-width: 28ch;
+    }
+
+    .theme-btn {
+      flex-shrink: 0;
+      border: 1px solid var(--grid);
+      background: var(--elevated);
+      color: var(--text);
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 1px 0 var(--shadow);
+      transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    }
+
+    .theme-btn:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+
+    .theme-btn:active { transform: scale(0.97); }
+
+    .hero-card {
+      background: var(--elevated);
+      border: 1px solid var(--muted);
+      border-radius: var(--radius);
+      padding: 22px 22px 20px;
+      margin-bottom: 28px;
+      box-shadow: 0 8px 28px var(--shadow);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.55rem, 4vw, 1.9rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .meta {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    .meta a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .meta a:hover { text-decoration: underline; }
+
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 22px 0 8px;
+    }
+
+    nav.toc a {
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text);
+      text-decoration: none;
+      background: var(--bg);
+      border: 1px solid var(--grid);
+      padding: 8px 12px;
+      border-radius: 999px;
+      transition: background 0.2s, border-color 0.2s, color 0.2s;
+    }
+
+    nav.toc a:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--on-accent);
+    }
+
+    main section {
+      margin-top: 28px;
+      padding: 22px;
+      background: var(--elevated);
+      border: 1px solid var(--muted);
+      border-radius: var(--radius);
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    p, li {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    p + p { margin-top: 10px; }
+
+    ul {
+      margin: 12px 0 0 1.15rem;
+      display: grid;
+      gap: 8px;
+    }
+
+    li strong { color: var(--text); font-weight: 600; }
+
+    .callout {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid var(--grid);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--grid);
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    footer a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 520px) {
+      header { flex-direction: column; }
+      .theme-btn { align-self: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="brand">Arrowly</div>
+        <p class="tagline">Clear the board. One careful tap at a time.</p>
+      </div>
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle color theme">Dark</button>
+    </header>
+
+    <div class="hero-card">
+      <span class="eyebrow">Legal</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        Effective date: <strong style="color:var(--text)">December 8, 2026</strong><br />
+        Contact:
+        <a href="mailto:abuzer.appstore@gmail.com">abuzer.appstore@gmail.com</a>
+      </p>
+      <nav class="toc" aria-label="Sections">
+        <a href="#overview">Overview</a>
+        <a href="#collect">Data we collect</a>
+        <a href="#use">How we use it</a>
+        <a href="#share">Sharing</a>
+        <a href="#security">Security</a>
+        <a href="#children">Children</a>
+        <a href="#rights">Your choices</a>
+        <a href="#changes">Changes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <main>
+      <section id="overview">
+        <h2>Overview</h2>
+        <p>
+          Arrowly (“Arrow Escape”, “we”, “us”, or “our”) is an offline casual arrow puzzle game for mobile devices.
+          This Privacy Policy explains what information the App handles, how it is used, and the choices available to you.
+        </p>
+        <div class="callout">
+          Arrowly is designed to work offline. We do not require accounts, and we do not sell your personal information.
+        </div>
+      </section>
+
+      <section id="collect">
+        <h2>Information we collect</h2>
+        <p>We collect only what is needed to run the game on your device:</p>
+        <ul>
+          <li>
+            <strong>Local game progress.</strong>
+            Level unlock status, completed levels, last played level, and whether you have seen the how-to-play guide.
+            This data stays on your device using on-device storage (for example, SharedPreferences / equivalent local storage).
+          </li>
+          <li>
+            <strong>Local preferences.</strong>
+            Appearance theme (system / light / dark) and sound on/off settings, stored only on your device.
+          </li>
+          <li>
+            <strong>App update checks.</strong>
+            The App may briefly use an internet connection to check whether a newer version is available in the App Store or Google Play,
+            so we can show an optional update prompt. This check uses public store listing information and does not create an Arrowly account for you.
+          </li>
+        </ul>
+        <p>
+          We do <strong style="color:var(--text)">not</strong> collect names, email addresses, phone numbers, precise location,
+          contacts, photos, payment card details, or advertising identifiers for profiling through Arrowly itself.
+        </p>
+      </section>
+
+      <section id="use">
+        <h2>How we use information</h2>
+        <ul>
+          <li>To save and restore your puzzle progress and settings on the same device.</li>
+          <li>To apply your chosen theme and sound preferences.</li>
+          <li>To notify you when a newer App version is available in the store.</li>
+          <li>To respond if you contact us by email about privacy or support.</li>
+        </ul>
+      </section>
+
+      <section id="share">
+        <h2>Sharing of information</h2>
+        <p>
+          We do not sell, rent, or trade your personal information.
+          Because gameplay progress and preferences are stored locally on your device, they are not uploaded to our servers by the App.
+        </p>
+        <p>
+          Your device platform (Apple App Store / Google Play) and operating system may process limited technical data under their own privacy policies
+          when you download the App, install updates, or when the App checks for a newer store version.
+        </p>
+        <p>
+          If you email us, that message and your email address are used only to reply to your request.
+        </p>
+      </section>
+
+      <section id="security">
+        <h2>Security</h2>
+        <p>
+          Local progress and preferences remain on your device. Please protect your device with a passcode or biometrics where available.
+          No method of storage is 100% secure; if you clear App data or uninstall the App, local progress may be permanently lost.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>Children’s privacy</h2>
+        <p>
+          Arrowly is a general-audience puzzle game and does not knowingly collect personal information from children.
+          We do not ask children to provide contact details inside the App. If you believe a child has sent us personal information by email,
+          contact us and we will delete it from our inbox when we become aware of it.
+        </p>
+      </section>
+
+      <section id="rights">
+        <h2>Your choices</h2>
+        <ul>
+          <li>
+            <strong>Clear progress in-app.</strong>
+            Use Settings → Clear data to reset level progress and guide status on your device. Theme preference is kept.
+          </li>
+          <li>
+            <strong>Delete local data.</strong>
+            You can also clear App storage or uninstall the App through your device settings.
+          </li>
+          <li>
+            <strong>Stop update checks.</strong>
+            Denying or restricting network access for the App will prevent store version checks; core gameplay remains available offline.
+          </li>
+          <li>
+            <strong>Questions or requests.</strong>
+            Email
+            <a href="mailto:abuzer.appstore@gmail.com" style="color:var(--accent);font-weight:600;text-decoration:none;">abuzer.appstore@gmail.com</a>
+            and we will respond as soon as reasonably possible.
+          </li>
+        </ul>
+      </section>
+
+      <section id="changes">
+        <h2>Changes to this policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. The “Effective date” at the top will change when we do.
+          Continued use of Arrowly after an update means you accept the revised policy. Please review this page periodically.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact us</h2>
+        <p>
+          If you have questions about this Privacy Policy or Arrowly’s privacy practices, contact:
+        </p>
+        <div class="callout">
+          Arrowly Support<br />
+          Email: <a href="mailto:abuzer.appstore@gmail.com" style="color:var(--accent);font-weight:700;text-decoration:none;">abuzer.appstore@gmail.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Arrowly. Offline arrow puzzles.</p>
+      <p style="margin-top:6px;">
+        <a href="mailto:abuzer.appstore@gmail.com">abuzer.appstore@gmail.com</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("themeToggle");
+      var year = document.getElementById("year");
+      if (year) year.textContent = String(new Date().getFullYear());
+
+      function preferred() {
+        var saved = localStorage.getItem("arrowly-privacy-theme");
+        if (saved === "light" || saved === "dark") return saved;
+        return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+
+      function apply(theme) {
+        root.setAttribute("data-theme", theme);
+        if (btn) btn.textContent = theme === "dark" ? "Light" : "Dark";
+        localStorage.setItem("arrowly-privacy-theme", theme);
+      }
+
+      apply(preferred());
+
+      if (btn) {
+        btn.addEventListener("click", function () {
+          var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          apply(next);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
